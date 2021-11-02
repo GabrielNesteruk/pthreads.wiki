@@ -111,7 +111,7 @@ a.*  Adapter klasowy
 * b. może byd zachowana, ograniczona lub rozszerzona
 * c. **nie zmienia się**
 * d. zawsze jest ograniczona
-Co to jest zjawisko „eksplozji klas”, przed którym zabezpiecza wzorzec Most (Bridge) ?
+23. Co to jest zjawisko „eksplozji klas”, przed którym zabezpiecza wzorzec Most (Bridge) ?
 * a. czym więcej funkcjonalności (wariantów) posiada dany produkt (rodzina klas), tym więcej nowych klas trzeba stworzyd, żeby dodad nową funkcjonalnośd
 * b. dodawanie do systemu nowych klas, które są podobne do już istniejących klas i przy lepszym projekcie zamiast dodania nowej klasy można by uczynid klasę istniejącą bardziej uniwersalną
 * c. dodanie nowej klasy do systemu powoduje koniecznośd napisania do niej klas dodatkowych (metaklas)
